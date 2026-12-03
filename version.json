@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "notes": "Thêm tự kiểm tra và cài bản cập nhật: mục Cập nhật trong bảng quản lý cam và menu Extensions → Ecohome Camera Studio → Kiểm tra cập nhật.",
+  "version": "1.2.0",
+  "notes": "Chế độ Cam mới: chỉnh mọi thứ ngay trên màn hình (thanh góc mở, độ chụm, clipping, nút 2 điểm tụ, tỉ lệ, chụp góc). Di chuyển bằng phím mũi tên thay WASD (không còn trùng phím tắt SketchUp), Ctrl+↑↓ nâng/hạ, kéo chuột xoay, lăn chuột tiến/lùi, chuột phải mở menu nhanh. Thêm Dời cả cam (cam + target) có khoá trục. Bảng quản lý gọn hơn, nhập số chuyển vào mục Nâng cao.",
   "url": "https://raw.githubusercontent.com/ecohome-tools/ecohome-camera-studio/main/dist/ecohome_camera_studio.rbz",
-  "sha256": "65d25fb9604c1debde990b8d03b2ebd85ef4020011c3d32e6944e101bfad1cee"
+  "sha256": "ad3c2fc3a7c7d9bc4c1f1f49c7fc655d4cf73b139714e98eb8187776c1204483"
 }
