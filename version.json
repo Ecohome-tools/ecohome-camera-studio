@@ -1,0 +1,6 @@
+{
+  "version": "1.1.0",
+  "notes": "Thêm tự kiểm tra và cài bản cập nhật: mục Cập nhật trong bảng quản lý cam và menu Extensions → Ecohome Camera Studio → Kiểm tra cập nhật.",
+  "url": "https://raw.githubusercontent.com/ecohome-tools/ecohome-camera-studio/main/dist/ecohome_camera_studio.rbz",
+  "sha256": "65d25fb9604c1debde990b8d03b2ebd85ef4020011c3d32e6944e101bfad1cee"
+}
