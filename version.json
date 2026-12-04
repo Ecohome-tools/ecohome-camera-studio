@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "notes": "Bảng điều khiển trên màn hình gọn lại, không còn chữ đè nhau (tính theo tỉ lệ phóng to của Windows), có nút Ẩn. Tách rõ Zoom (tiêu cự mm, cam đứng yên) và núm Phối cảnh (tự về giữa: kéo phải sâu hơn, kéo trái phẳng hơn, giữ nguyên khung). Kéo viền xanh / 8 tay nắm để cắt khung ảnh như crop, giữ Shift ở góc để giữ tỉ lệ.",
+  "version": "2.0.0",
+  "notes": "Cam thành vật thể trong model (thân cam + target trên Tag \"Ecohome Camera\"), làm việc như 3ds Max: Đặt cam = bấm giữ ở vị trí cam, kéo về hướng nhìn, thả chuột. Dời / nhân bản / xoá bằng Select, Move, Move + Ctrl, Delete của SketchUp; chuột phải thân cam để chọn cả cụm. Click đúp thân cam để nhìn qua cam. Trong khung cam: click target để dời, nút 2/3 điểm tụ, Walk / Look Around của SketchUp tự ghi góc vào cam. Bỏ phím mũi tên và các nút trùng với SketchUp; toolbar còn 4 nút. Ảnh xuất không lẫn vật thể cam. Cam cũ tự sinh vật thể khi mở model.",
   "url": "https://raw.githubusercontent.com/ecohome-tools/ecohome-camera-studio/main/dist/ecohome_camera_studio.rbz",
-  "sha256": "d5d9bf7fb7ab8f145a42369fbdf002589d1490820e15ec5c6c217f702d35a0a8"
+  "sha256": "f888480e480f6254585a694fb1c940df0684fd5d41021f96536665d76109bdaa"
 }
