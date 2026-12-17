@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0",
-  "notes": "Làm lại thành AI Camera, chỉ còn 4 nút: chọn mặt sàn rồi bấm AI phân tích, plugin tự thử nhiều góc (góc chéo, chính diện, đặc tả đồ, đặt ngoài tường cho phòng nhỏ), chấm điểm, rồi Codex CLI xem ảnh để chọn góc đẹp, đặt tên và chỉnh nhẹ; tick góc muốn giữ để tạo Scene AI_xx. FPS đi lại trong vùng sàn bằng phím mũi tên, kéo chuột nhìn, Enter lưu Scene. Nút khoá 2 điểm tụ: nhìn lên/xuống vẫn giữ đường đứng thẳng (Windows). Xuất ảnh hàng loạt các Scene. Cam của bản cũ chuyển thành Scene bằng 1 nút.",
+  "version": "3.1.0",
+  "notes": "FPS nhận phím qua bảng điều khiển riêng nên không còn trùng phím tắt SketchUp: W A S D / mũi tên đi, Q E nâng hạ, Shift chạy, Enter lưu Scene, kéo chuột trong ô điều khiển hoặc viewport để nhìn quanh. Nhập trực tiếp cao độ mắt, góc mở / tiêu cự, góc nhìn lên xuống, tỉ lệ khung. Thêm tỉ lệ \"Theo khung nhìn\" (fit viewport, không viền). Sửa cao độ mắt và góc mở cho từng góc AI. Thêm góc mở mặc định khi phân tích.",
   "url": "https://raw.githubusercontent.com/ecohome-tools/ecohome-camera-studio/main/dist/ecohome_camera_studio.rbz",
-  "sha256": "a0610da82be4965e5baa49f4ecb9636703b6eeacdaf78a50afbde1744563cb6e"
+  "sha256": "883d0c1ce6f96e2618d745e3c41958f755b6a2833c971811a8e08ee1d97c2ef7"
 }
