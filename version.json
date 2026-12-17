@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "notes": "Cam thành vật thể trong model (thân cam + target trên Tag \"Ecohome Camera\"), làm việc như 3ds Max: Đặt cam = bấm giữ ở vị trí cam, kéo về hướng nhìn, thả chuột. Dời / nhân bản / xoá bằng Select, Move, Move + Ctrl, Delete của SketchUp; chuột phải thân cam để chọn cả cụm. Click đúp thân cam để nhìn qua cam. Trong khung cam: click target để dời, nút 2/3 điểm tụ, Walk / Look Around của SketchUp tự ghi góc vào cam. Bỏ phím mũi tên và các nút trùng với SketchUp; toolbar còn 4 nút. Ảnh xuất không lẫn vật thể cam. Cam cũ tự sinh vật thể khi mở model.",
+  "version": "3.0.0",
+  "notes": "Làm lại thành AI Camera, chỉ còn 4 nút: chọn mặt sàn rồi bấm AI phân tích, plugin tự thử nhiều góc (góc chéo, chính diện, đặc tả đồ, đặt ngoài tường cho phòng nhỏ), chấm điểm, rồi Codex CLI xem ảnh để chọn góc đẹp, đặt tên và chỉnh nhẹ; tick góc muốn giữ để tạo Scene AI_xx. FPS đi lại trong vùng sàn bằng phím mũi tên, kéo chuột nhìn, Enter lưu Scene. Nút khoá 2 điểm tụ: nhìn lên/xuống vẫn giữ đường đứng thẳng (Windows). Xuất ảnh hàng loạt các Scene. Cam của bản cũ chuyển thành Scene bằng 1 nút.",
   "url": "https://raw.githubusercontent.com/ecohome-tools/ecohome-camera-studio/main/dist/ecohome_camera_studio.rbz",
-  "sha256": "f888480e480f6254585a694fb1c940df0684fd5d41021f96536665d76109bdaa"
+  "sha256": "a0610da82be4965e5baa49f4ecb9636703b6eeacdaf78a50afbde1744563cb6e"
 }
