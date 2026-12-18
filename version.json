@@ -1,6 +1,6 @@
 {
-  "version": "3.2.0",
-  "notes": "FPS kiểu game: bảng FPS tự giữ phím ngay khi vào (click viewport cũng tự trả phím về). Click ô điều khiển để khoá chuột, rê chuột là nhìn quanh như game, Esc nhả chuột, Esc lần nữa thoát. Phím: W/S tiến lùi, A/D đi ngang, ←/→ xoay, R/F (PgUp/PgDn) nhìn lên xuống, Q/E hạ nâng, Shift chạy, lăn chuột zoom, Enter lưu Scene. Thêm ô Hướng nhìn và nút xoay ±15° / ±90°.",
+  "version": "3.3.0",
+  "notes": "Mỗi góc AI chỉnh được tiêu cự (mm, có nút −/+) / góc mở, cao mắt, nhìn lên xuống, tỉ lệ ảnh riêng (kể cả Theo khung nhìn – fit viewport) và hướng ngang/dọc. Góc đã có Scene thì sửa xong Scene tự cập nhật luôn (camera, 2 điểm tụ, tỉ lệ, mặt cắt); có ô tắt Tự cập nhật Scene. Scene tạo từ bản cũ được tự nối lại theo tên.",
   "url": "https://raw.githubusercontent.com/ecohome-tools/ecohome-camera-studio/main/dist/ecohome_camera_studio.rbz",
-  "sha256": "4e980a037b99755093ffd86a7f67e1e394c5f0b6a4162b41364f43570e5df68b"
+  "sha256": "83f58b81c0ac164f054d5fa7dc564d2f044470cca40ea65b8748ed7e67514aac"
 }
