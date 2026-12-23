@@ -1,6 +1,6 @@
 {
-  "version": "3.4.0",
-  "notes": "Quy trình mới 3 bước: cài đặt, chọn sàn ngay trong viewport (kể cả sàn trong group), rồi quét và phân tích. Quét phòng bằng tia để tìm tường, bề dày tường, ô cửa, trần; có ô Trần giả định khi chưa dựng trần. Sửa cam ngoài tường: mặt cắt song song với tường, mỗi Scene giữ mặt cắt riêng, có 3 chế độ Tắt / Tự động / Luôn có. Nút Đồng bộ tất cả cam, nút Xoá từng cam (cả Scene), sửa cam nào là Scene đó đổi theo ngay. Ctrl+Z hoàn tác được.",
+  "version": "3.5.0",
+  "notes": "Thêm mục Hiển thị chung: chỉnh Style và Shadows một lần rồi áp cho tất cả Scene bằng một nút (Ctrl+Z hoàn tác được), hoặc bật Luôn dùng chung để mọi Scene theo cùng một hiển thị. Góc cam và mặt cắt từng Scene giữ nguyên. Sửa cam ngoài tường không còn ghi đè style riêng của Scene.",
   "url": "https://raw.githubusercontent.com/ecohome-tools/ecohome-camera-studio/main/dist/ecohome_camera_studio.rbz",
-  "sha256": "e11181b6065a9c625ea7677b5787e38740057fd4e23d85ceaf25276b80212676"
+  "sha256": "05661bf6da0244fbf5438c22f594567b0ef36c86cf345c85710b5434e4530c8d"
 }
